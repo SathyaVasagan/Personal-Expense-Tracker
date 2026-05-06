@@ -1,0 +1,54 @@
+Date,Amount,Category,Description,Type
+2026-03-01,45000,Salary,Monthly Salary,Income
+2026-03-02,1200,Bills,Electricity Bill,Expense
+2026-03-03,799,Entertainment,Netflix Subscription,Expense
+2026-03-04,450,Food,Breakfast at Cafe,Expense
+2026-03-05,1800,Travel,Train Ticket to Chennai,Expense
+2026-03-06,2500,Shopping,New Shoes,Expense
+2026-03-07,650,Food,Swiggy Order,Expense
+2026-03-08,499,Entertainment,Spotify Subscription,Expense
+2026-03-09,1500,Bills,Internet Recharge,Expense
+2026-03-10,2200,Health,General Checkup,Expense
+2026-03-12,700,Food,Zomato Order,Expense
+2026-03-14,950,Travel,Uber Ride,Expense
+2026-03-16,3500,Shopping,Amazon Electronics,Expense
+2026-03-18,500,Food,Lunch with Friends,Expense
+2026-03-20,1200,Bills,Water Bill,Expense
+2026-03-22,900,Entertainment,Movie Tickets,Expense
+2026-03-24,1400,Travel,Bus Ticket,Expense
+2026-03-26,850,Food,Burger King,Expense
+2026-03-28,5000,Health,Dental Treatment,Expense
+2026-03-30,1800,Shopping,Clothing Purchase,Expense
+2026-04-01,45000,Salary,Monthly Salary,Income
+2026-04-02,1400,Bills,Electricity Bill,Expense
+2026-04-03,799,Entertainment,Netflix Subscription,Expense
+2026-04-04,600,Food,Restaurant Dinner,Expense
+2026-04-05,2500,Travel,Flight Ticket,Expense
+2026-04-06,3000,Shopping,Myntra Shopping,Expense
+2026-04-08,850,Food,Zomato Order,Expense
+2026-04-10,1500,Bills,Internet Recharge,Expense
+2026-04-11,2500,Health,Medical Checkup,Expense
+2026-04-13,1200,Travel,Ola Ride,Expense
+2026-04-15,750,Food,Cafe Coffee Day,Expense
+2026-04-17,12000,Shopping,New Mobile Phone,Expense
+2026-04-19,1000,Entertainment,Weekend Movie,Expense
+2026-04-21,1300,Bills,Phone Recharge,Expense
+2026-04-23,900,Food,Dominos Pizza,Expense
+2026-04-25,4800,Travel,Weekend Trip,Expense
+2026-04-27,3500,Health,Hospital Consultation,Expense
+2026-04-28,650,Food,Swiggy Order,Expense
+2026-04-29,2400,Shopping,Headphones Purchase,Expense
+2026-04-30,1100,Entertainment,IPL Match Tickets,Expense
+2026-05-01,45000,Salary,Monthly Salary,Income
+2026-05-01,1600,Bills,Electricity Bill,Expense
+2026-05-02,799,Entertainment,Netflix Subscription,Expense
+2026-05-02,950,Food,Restaurant Lunch,Expense
+2026-05-03,3200,Travel,Train and Taxi Charges,Expense
+2026-05-03,1800,Shopping,New Backpack,Expense
+2026-05-04,1500,Bills,Internet Recharge,Expense
+2026-05-04,4200,Health,Hospital Checkup,Expense
+2026-05-05,850,Food,Zomato Order,Expense
+2026-05-05,1100,Travel,Uber Ride,Expense
+2026-05-06,7200,Shopping,Laptop Accessories,Expense
+2026-05-06,1300,Entertainment,Streaming Services,Expense
+2026-05-06,700,Food,Family Dinner,Expense
